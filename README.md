@@ -22,8 +22,8 @@ Macro-F1; eğitimli modeller tam test kümelerinde, LLM'ler her alandan seçilen
 
 - Eğitimli modeller arasında BERTurk her alanda en iyisidir ve alan değişimine en dayanıklı modeldir.
 - Karakter n-gramlı TF-IDF + Lojistik Regresyon, ortalamada yalnızca 3,7 puan geride kalırken yaklaşık 70 kat daha hızlı eğitilir.
-- Büyük GPT modelleri hiç eğitim verisi görmeden ürün ve film/otel yorumlarında BERTurk'ü geçer; etiketlerin
-  metnin görünen duygusuyla sıklıkla örtüşmediği tweet alanında ise belirgin biçimde geride kalır.
+- Büyük GPT modelleri hiç eğitim verisi görmeden ürün ve film/otel yorumlarında BERTurk'ü geçer; hatalı
+  etiketlenmiş örneklerin yoğun olduğu tweet alanında ise belirgin biçimde geride kalır.
 - Dengesiz ürün alanında (%93,7 pozitif) doğruluk yanıltıcıdır; bu nedenle ana ölçüt macro-F1'dir.
 
 ## Proje yapısı
