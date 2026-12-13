@@ -97,8 +97,8 @@ Maliyet, ölçülen belirteç sayıları ve `llm_eval.py` içindeki `PRICES` tab
 - **Klasik ML:** Türkçeye uygun küçük harf dönüşümü (I→ı, İ→i), kelime 1-2 gram ve karakter 2-5 gram TF-IDF,
   sınıf ağırlıklandırma.
 - **Derin öğrenme:** BiLSTM (5 epoch); BERTurk ve DistilBERTurk (2 epoch, AdamW, lr = 2·10⁻⁵, ağırlıklı kayıp).
-- **LLM:** yalnızca talimat (sıfır-örnekli) veya talimat + 6 elle yazılmış örnek (az-örnekli); sıcaklık 0;
-  geçersiz cevap yanlış sayılır.
+- **LLM:** yalnızca talimat (sıfır-örnekli) veya talimat + 6 elle yazılmış örnek (az-örnekli); yerel modellerde
+  sıcaklık 0, API modellerinde sağlayıcının varsayılan ayarları; geçersiz cevap yanlış sayılır.
 - **Değerlendirme:** macro-F1 (ana ölçüt), doğruluk, alanlar arası test, öğrenme eğrisi, eğitim ve tahmin süresi.
 
 ## Veri ve lisans
