@@ -16,3 +16,8 @@ __pycache__/
 
 # Büyük dosyalar: eğitilmiş modeller (ilk kurulumda yeniden eğitilir)
 ai/models/
+
+# Çalıştırma kayıtları ve deneme çıktıları
+ai/logs/
+ai/results/*_quick.json
+ai/results/classical_log.txt

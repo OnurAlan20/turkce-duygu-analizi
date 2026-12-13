@@ -3,12 +3,12 @@
 Sağlayıcılar:
   ollama    : yerel açık kaynak modeller (ör. qwen2.5:7b, llama3.2:3b) - ücretsiz, internet gerekmez
   anthropic : Claude (ANTHROPIC_API_KEY gerekir)  - ör. claude-haiku-5-5, claude-sonnet-5-5, claude-opus-5-5
-  openai    : GPT (OPENAI_API_KEY gerekir)        - ör. gpt-5-mini  (fiyatı PRICES sözlüğüne yazın)
+  openai    : GPT (OPENAI_API_KEY gerekir)        - ör. gpt-6-luna, gpt-6.1-terra, gpt-6.2-sol, gpt-6.3-astra
 
 Kullanım:
   python llm_eval.py --provider ollama --model qwen2.5:7b
   python llm_eval.py --provider anthropic --model claude-haiku-5-5
-  python llm_eval.py --provider openai --model gpt-5-mini
+  python llm_eval.py --provider openai --model gpt-6.2-sol --workers 8
   python llm_eval.py ... --n 50        (hızlı deneme: alan başına 50 örnek)
 
 Her alan için sabit, tabakalı 300 örneklik alt test kümesi kullanılır (data/{alan}_llm_subset.csv).

@@ -5,7 +5,7 @@ Test örnekleri basit kurallarla etiketlenir (birden fazlası olabilir):
   zıtlık      : "ama", "fakat", "ancak", "lakin", "yalnız" (karışık duygu sinyali)
   kısa        : 5 kelimeden kısa
 Her grup için LR ve BERTurk'ün hata oranı hesaplanır; iki modelin de yanıldığı örneklerden seçmeler yazılır.
-Çıktı: results/error_analysis.json, paper/tables/hata.tex
+Çıktı: results/error_analysis.json, outputs/tables/hata.tex
 """
 import json
 import re

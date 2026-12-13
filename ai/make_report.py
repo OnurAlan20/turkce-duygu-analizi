@@ -1,6 +1,6 @@
 """Tüm sonuç dosyalarını birleştirir (ai/ klasöründen çalıştırın):
   - outputs/figures/*.pdf|png : makale ve sunum şekilleri
-  - outputs/tables/*.tex : makale tabloları (sayılar ELLE kopyalanmaz, buradan gelir)
+  - outputs/tables/*.tex : makale tabloları (sayılar elle kopyalanmaz, doğrudan sonuç dosyalarından üretilir)
   - ../client/src/data/summary.json : arayüzdeki sonuç paneli verisi
   - results/summary.json : aynı özet
   --makale KLASÖR verilirse şekiller ve tablolar makale klasörüne (figures/, tables/) kopyalanır.
