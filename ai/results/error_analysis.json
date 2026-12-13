@@ -1,0 +1,214 @@
+{
+ "gruplar": [
+  {
+   "grup": "tümü",
+   "n": 7088,
+   "lr_hata": 0.07844243792325056,
+   "bert_hata": 0.06137133182844244
+  },
+  {
+   "grup": "olumsuzlama",
+   "n": 2375,
+   "lr_hata": 0.08842105263157894,
+   "bert_hata": 0.061052631578947365
+  },
+  {
+   "grup": "zıtlık",
+   "n": 1690,
+   "lr_hata": 0.10473372781065089,
+   "bert_hata": 0.07751479289940828
+  },
+  {
+   "grup": "kısa",
+   "n": 430,
+   "lr_hata": 0.11162790697674418,
+   "bert_hata": 0.08372093023255814
+  },
+  {
+   "grup": "olumsuzlama yok",
+   "n": 4713,
+   "lr_hata": 0.0734139613834076,
+   "bert_hata": 0.06153193295141099
+  }
+ ],
+ "ornekler": {
+  "ikisi_de_yanlis": [
+   {
+    "alan": "urun",
+    "text": "daha önce kullandığım bulaşık süngerimden arayacağım yine.",
+    "y": 0,
+    "tags": []
+   },
+   {
+    "alan": "tweet",
+    "text": "Sen olarak dünyaya gelmediğimiz için şükrettik bugün",
+    "y": 0,
+    "tags": []
+   },
+   {
+    "alan": "tweet",
+    "text": "Beyin acayip çalışıyor Zehir gibi valla",
+    "y": 1,
+    "tags": []
+   },
+   {
+    "alan": "tweet",
+    "text": "CHP Yunan dostlarına meselesini nasıl anlatacaklarını kararlaştırmak için Parti Meclisini acil olarak toplan",
+    "y": 0,
+    "tags": []
+   },
+   {
+    "alan": "humir",
+    "text": "flimde bi kusur bulamadın bulamadında bula bula sattığı makinadamı buldun kusuru bide vs vs demişsin başka kusur bulamamışsınki kimi kandırıyosun sen amacın nedir ne yapmak istiyorsun hem yukarda makina hakkında bişey yazmışsın ne olduğu ne demek istediğini ben anlamadım anlayan varsa allah için biri çıkıp izah etsin :) arkadaş eski türkçe yazıyorda :D",
+    "y": 1,
+    "tags": []
+   },
+   {
+    "alan": "tweet",
+    "text": "kafasız tavuk gibi gezme ortalıkta",
+    "y": 1,
+    "tags": []
+   },
+   {
+    "alan": "urun",
+    "text": "bi büyük çöp poşeti boyutunda ambalaj yapılmış ve elyaftan bi kilifa sokulmuş...cikatdiginizda vakumlu incecik bi halde kalıyor ve ufacık bi d3lik açtığınızda hemen hava boşaliyor...5 dk içinde formunu alıyor fakat 2 3 saat beklenmeli yatmadan...umarım beklentilerimize uyar",
+    "y": 1,
+    "tags": [
+     "zıtlık"
+    ]
+   },
+   {
+    "alan": "humir",
+    "text": "Korku seni tutsak eder, umut ise özgür bırakır.",
+    "y": 0,
+    "tags": []
+   },
+   {
+    "alan": "tweet",
+    "text": "damlanin başarili güzel olmasi reyting getiriyor olmasi bi kiskanç kizlari bi de barzo fanlari rahatsiz ediyor",
+    "y": 0,
+    "tags": []
+   },
+   {
+    "alan": "urun",
+    "text": "ürün iyi, teslimat iyi fakat kutudan çıkan şarj aleti ülkemizdeki prizlere uygun değil bunun sebebi de ithalatçı garantili olması. bunu çözmek için şarj aletini değiştirmek yerine ürünün yanına promosyon ekler gibi dönüştürücü eklemişler. böyle olunca şarj aleti devasa büyüklükte oluyor, yenisini almayı düşünüyorum.",
+    "y": 0,
+    "tags": [
+     "olumsuzlama",
+     "zıtlık"
+    ]
+   },
+   {
+    "alan": "humir",
+    "text": "filmin seneryosunu yazan Wolfgang Petersen igrençç sonunu batırmış hayal kırıklıgı filmin içine etmiş",
+    "y": 1,
+    "tags": []
+   },
+   {
+    "alan": "humir",
+    "text": "bence oldukça ilginç bir film. en azından şimdiye kadar alıştığımız konulardan çok farklı. ama filmin sonu gerçekten çok kötü ve saçma olmuş.filmin bütn gidişatını bozuyor.",
+    "y": 1,
+    "tags": [
+     "zıtlık"
+    ]
+   }
+  ],
+  "lr_yanlis_bert_dogru": [
+   {
+    "alan": "urun",
+    "text": "memnun kalmasa idim iade alıyor param cebimde yani sıkıntısız problemsiz bir alış-veriş sitesi...",
+    "y": 1,
+    "tags": []
+   },
+   {
+    "alan": "tweet",
+    "text": "alçak köpek sen sırıtıp TV de çay içerek darbeyi seyredin degilmisin",
+    "y": 0,
+    "tags": []
+   },
+   {
+    "alan": "humir",
+    "text": "Makyajları beğenmedim,saçma bölümleri vardı,ama film güzeldi...",
+    "y": 1,
+    "tags": [
+     "zıtlık"
+    ]
+   },
+   {
+    "alan": "urun",
+    "text": "basıncı iyi. çok ergonomik. fazla sesli değil. köpük biraz akışkan oluyor ama idare eder.",
+    "y": 1,
+    "tags": [
+     "olumsuzlama",
+     "zıtlık"
+    ]
+   },
+   {
+    "alan": "humir",
+    "text": "Sırf iki kuruş para kaybederim endişesiyle filme türkçe dublaj yapan yayın şirketini kınıyorum. Ama film bomba gibi!Filme lafım yok.Gülmekten karnıma ağrılar girdi.Ne yapalım, DVD sini bekliycez orjinal ses için.",
+    "y": 1,
+    "tags": [
+     "olumsuzlama",
+     "zıtlık"
+    ]
+   },
+   {
+    "alan": "humir",
+    "text": "bir film 8 defamı izlenir ya hayatımın filmi ve her izledigimde farklı bir ayrıntı belirginleşiyor . film okadar zenginki her insanın hoşlanacagı bir ayrıntı var sırf filmin sonunu tahmin etmekle alakalı basit bir film yorumlama ifadesi degil . film resmen hayatın her alanına vurgu yapıyor gibi geliyor bana. bir izliyorum vay be filmin sonuna bak diyorum . yine izliyorum bu sefer umuttan bahseden ayrıntılar göze çarpıyor ve yine izliyorum karakterlerin hepsinin kendine has bir duuruşu oldugunu seziyorum . yine izliyorum filmin sonuna dogru morgan amcanın heyete yaptıgı o her kelimesi kitaplık sözleri beni can evimden vuruyor . daha ne diim azcık filmden anlayan bu filmde kendine bir yer bulur . bulurki bu kadar adam sap degil sahiplenmeleri boşa degil. yalnız bende bir umutsuzluk varki şunun gibi bir film kıyamete kadar gelmez gibime geliyor",
+    "y": 1,
+    "tags": [
+     "olumsuzlama",
+     "zıtlık"
+    ]
+   },
+   {
+    "alan": "tweet",
+    "text": "Reis açta gölgesinde uzanak bu nasıl bir sokma şeklidir",
+    "y": 0,
+    "tags": []
+   },
+   {
+    "alan": "humir",
+    "text": "Çağan Irmak demek sanırım bu filmi anlatmaya yeter de artar bile. Asmalı Konak gibi saçma sapan dizileri yerden yere vurduk ama bakıldıgında o diziler bize bu film gibi guzel eserleri kazandırdı dolaylı da olsa. 80 ihtilalini anlatan bir film izleyecegim diyerekten heyecanla gittim filme. Çünkü 12 Eylul 1980 tarihinden sonra bazı insanlara öyle bir dokunmuşlar ki, öyle bir acıtmışlar ki bir taraflarını hepsi söz birliği etmişcesine susarlar. Anlatmazlar..İhtilalde sandıklara kapatılmayan, loş ışıklarda işkence görmeyen insanlardan, yani başka başka kişilerden dinledik aslında biz yaşananları. Onların gözünden anlatmak gerekti olayları özellikle benim gibi 80 sonrası doğumlu gençlere. Ama ben bu filmde 80 ihtilalinin açtığı yaraları anlatan bir yön bulamadım. Evet filmin başrol oyuncusu bu ihtilalden muzdarip bir kişiydi ama en basitinden filmin geçtiği köyde ihtilale dair hiçbir iz yoktu. (Vizontele Tuubayı hatırlayınız) Onun dışında Mustafa Hakkında Herşeyden sonra Türk sinemasının ikinci lokomotifi diyebileceğim bir film. Yanınız da mutlaka mendil bulundurunuz. Bencileyin yok ışık, yok kameranın açısı yok lens mens diye filmi didik didik ederek izleyen bir adamı bile ağlattı bu eser. Tam filmin etkisinden yavaş yavaş kurtuldum dediğim anda -kekemesolist- takma adlı arkadaşın yorumuyla tekrar perişan oldum. Aşkolsun be.. Küçük bir not : Lütfen artık Türk filmlerinde mikrofon ya da ekipten birilerinin uzuvları görünmesin. (Baba ile oğulun köydeki eve ilk gelişlerinde babaannenin kalacakları odayı gösterdigi sekansa dikkat ediniz.)",
+    "y": 1,
+    "tags": [
+     "olumsuzlama",
+     "zıtlık"
+    ]
+   },
+   {
+    "alan": "humir",
+    "text": "özellikle Leonardo di Caprio'nun artık titanic'teki tıfıl olmadığını gözler önüne seren filmlerden birisi olmuş. aynı zamanda bu olayın evveliyatını da anlatan ilginç bir belgesel izlemiştim, ki aynı olayın ekseriyatında ilerlemekte. Yani senaryo, gerçeklerle tamamiyle örtüşüyor. Her ne kadar amerikanvari sahnelerle de kimi zaman film boğulmuş olsa da, film 2 saatlik süresi boyunca, hemen hemen hiç sıkmadan, izleyicisine sadık bir şekilde sıkmadan bitiveriyor. Bir de, artı puan olarak Djimon Hounsou var. Özellikle elinde kürekle, zenciye dalacağı sahnedeki oyunculuğu ne oyunculuktur be kardeşim dedirtti izlerken. Jennifer Connely'de kimi zaman iğreti durmuş, hani sanki sonradan eklenmiş, normalde senaryoda ilişkisi yokmuş gibi bir havası var, ama yine de bağlantı açısından iyi bir rol verilmiş kendisine.. kısacası, milyon dolarlar, ya da o da olmadı milyarlarca para yapan elmaslar ve de, akabinde işlenen takıların yapılabilmesi için insanların neleri çektiğini ya da çekmiş olduğunu belgelemek adına iyi yapılmış bir film. Edward Zwick'de özellikle ''mağdur olan, ama sonunda kaancı olan'' kişileri perdeye iyi yansıtabiliyor. (bkz: the last samurai, glory). Bence iyi olmuş, aldığı puan biraz falza olsa da, bir 7,5/10 puan tam yakışır..",
+    "y": 1,
+    "tags": [
+     "olumsuzlama",
+     "zıtlık"
+    ]
+   },
+   {
+    "alan": "humir",
+    "text": "Söylediklerimin arkasındayım.Benden sonra yapılan yorumları okudum da yazdıklarımda ne kadar doğru olduğumu gördüm.Burda tabiki filme yorum yapıyoruz.Filmin ana teması üstünden yorum yapıyoruz.Eş cinselliği tartışmayacağızda neyi tartışacağız.Eş cinsellik kavramının neresi doğal bi kavram anlamadım.Ben çok geri kafalıyım demek.:) Şimdi düşünüyorum bundan 20 yıl sonra bir film vizyona giricek dahada çarpık ir ilişkiyi yaşamı anlatacak ve inanın buda bize doğal gelicek.Aşalım biraz kendimizi değilmi gerici olmayalım :))",
+    "y": 0,
+    "tags": []
+   },
+   {
+    "alan": "humir",
+    "text": "Çalışanlar çok güleryüzlüydü. Müşteri ile çok ciddi iletişim kuruyorlardı. Düşüncenizi okuyor bütün çalışanlar.",
+    "y": 1,
+    "tags": []
+   },
+   {
+    "alan": "tweet",
+    "text": "her kızın gizli bi olgun erkek sevdası vardır",
+    "y": 1,
+    "tags": []
+   }
+  ],
+  "sayilar": {
+   "ikisi_de_yanlis": 246,
+   "sadece_lr_yanlis": 310,
+   "sadece_bert_yanlis": 189,
+   "toplam": 7088
+  }
+ }
+}

@@ -1,0 +1,24 @@
+[urun] epoch 1 kayıp=0.5680 (9 sn)
+[urun] epoch 2 kayıp=0.3345 (19 sn)
+[urun] epoch 3 kayıp=0.1666 (43 sn)
+[urun] epoch 4 kayıp=0.0656 (60 sn)
+[urun] epoch 5 kayıp=0.0558 (73 sn)
+  urun->urun: acc=0.9356 mF1=0.6983
+  urun->humir: acc=0.6184 mF1=0.5765
+  urun->tweet: acc=0.5320 mF1=0.4367
+[humir] epoch 1 kayıp=0.4726 (15 sn)
+[humir] epoch 2 kayıp=0.2494 (29 sn)
+[humir] epoch 3 kayıp=0.1408 (50 sn)
+[humir] epoch 4 kayıp=0.0640 (67 sn)
+[humir] epoch 5 kayıp=0.0301 (81 sn)
+  humir->urun: acc=0.7886 mF1=0.5810
+  humir->humir: acc=0.8668 mF1=0.8666
+  humir->tweet: acc=0.5082 mF1=0.5072
+[tweet] epoch 1 kayıp=0.5547 (16 sn)
+[tweet] epoch 2 kayıp=0.3167 (30 sn)
+[tweet] epoch 3 kayıp=0.1448 (45 sn)
+[tweet] epoch 4 kayıp=0.0577 (59 sn)
+[tweet] epoch 5 kayıp=0.0259 (74 sn)
+  tweet->urun: acc=0.9140 mF1=0.5067
+  tweet->humir: acc=0.5092 mF1=0.3717
+  tweet->tweet: acc=0.8355 mF1=0.8340

@@ -1,0 +1,22 @@
+[qwen2.5:7b zero-shot] urun 0/300 -> 'negatif'
+[qwen2.5:7b zero-shot] urun 50/300 -> 'pozitif'
+[qwen2.5:7b zero-shot] urun 100/300 -> 'pozitif'
+[qwen2.5:7b zero-shot] urun 150/300 -> 'Pozitif'
+[qwen2.5:7b zero-shot] urun 200/300 -> ' pozitif'
+[qwen2.5:7b zero-shot] urun 250/300 -> 'Pozitif'
+urun: acc=0.8800 mF1=0.6936 geçersiz=0 452 ms/örnek  $0.0000/1000
+[qwen2.5:7b zero-shot] humir 0/300 -> 'Pozitif'
+[qwen2.5:7b zero-shot] humir 50/300 -> 'Pozitif'
+[qwen2.5:7b zero-shot] humir 100/300 -> 'negatif'
+[qwen2.5:7b zero-shot] humir 150/300 -> 'Pozitif'
+[qwen2.5:7b zero-shot] humir 200/300 -> 'negatif'
+[qwen2.5:7b zero-shot] humir 250/300 -> 'negatif'
+humir: acc=0.9167 mF1=0.9166 geçersiz=0 563 ms/örnek  $0.0000/1000
+[qwen2.5:7b zero-shot] tweet 0/300 -> 'Pozitif'
+[qwen2.5:7b zero-shot] tweet 50/300 -> 'negatif'
+[qwen2.5:7b zero-shot] tweet 100/300 -> 'negatif'
+[qwen2.5:7b zero-shot] tweet 150/300 -> 'Pozitif'
+[qwen2.5:7b zero-shot] tweet 200/300 -> 'Negatif'
+[qwen2.5:7b zero-shot] tweet 250/300 -> 'Negatif'
+tweet: acc=0.6433 mF1=0.6300 geçersiz=0 333 ms/örnek  $0.0000/1000
+Yazıldı: ollama__qwen2.5-7b__zero-shot

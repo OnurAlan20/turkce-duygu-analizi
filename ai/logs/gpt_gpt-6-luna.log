@@ -1,0 +1,7 @@
+[gpt-6-luna zero-shot] urun örnek cevaplar: ['negatif', 'negatif', 'pozitif', 'pozitif', 'pozitif']
+urun: acc=0.9200 mF1=0.7558 geçersiz=0 836 ms/örnek  $0.0139/1000
+[gpt-6-luna zero-shot] humir örnek cevaplar: ['pozitif', 'negatif', 'pozitif', 'negatif', 'negatif']
+humir: acc=0.9533 mF1=0.9533 geçersiz=0 864 ms/örnek  $0.0173/1000
+[gpt-6-luna zero-shot] tweet örnek cevaplar: ['pozitif', 'negatif', 'negatif', 'negatif', 'negatif']
+tweet: acc=0.6600 mF1=0.6380 geçersiz=0 783 ms/örnek  $0.0116/1000
+Yazıldı: openai__gpt-6-luna__zero-shot

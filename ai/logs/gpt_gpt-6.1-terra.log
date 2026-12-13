@@ -1,0 +1,7 @@
+[gpt-6.1-terra zero-shot] urun örnek cevaplar: ['negatif', 'negatif', 'pozitif', 'pozitif', 'pozitif']
+urun: acc=0.9500 mF1=0.8269 geçersiz=0 1247 ms/örnek  $0.1392/1000
+[gpt-6.1-terra zero-shot] humir örnek cevaplar: ['pozitif', 'negatif', 'pozitif', 'negatif', 'negatif']
+humir: acc=0.9733 mF1=0.9733 geçersiz=0 1246 ms/örnek  $0.1729/1000
+[gpt-6.1-terra zero-shot] tweet örnek cevaplar: ['pozitif', 'negatif', 'negatif', 'negatif', 'negatif']
+tweet: acc=0.6700 mF1=0.6492 geçersiz=0 1236 ms/örnek  $0.1162/1000
+Yazıldı: openai__gpt-6.1-terra__zero-shot

@@ -1,0 +1,9 @@
+gpt-6-luna  0 Sun Dec 13 14:28:39 +03 2026
+gpt-6-luna --few_shot 0 Sun Dec 13 14:30:20 +03 2026
+gpt-6.1-terra  0 Sun Dec 13 14:32:45 +03 2026
+gpt-6.1-terra --few_shot 0 Sun Dec 13 14:35:09 +03 2026
+gpt-6.2-sol  0 Sun Dec 13 14:37:15 +03 2026
+gpt-6.2-sol --few_shot 0 Sun Dec 13 14:39:26 +03 2026
+gpt-6.3-astra  0 Sun Dec 13 14:42:38 +03 2026
+gpt-6.3-astra --few_shot 0 Sun Dec 13 14:45:55 +03 2026
+GPT_DONE

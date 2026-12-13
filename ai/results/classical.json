@@ -1,0 +1,795 @@
+{
+ "in_domain": [
+  {
+   "alan": "urun",
+   "oznitelik": "kelime",
+   "model": "Naive Bayes",
+   "accuracy": 0.9376458819606536,
+   "macro_f1": 0.4943699470849859,
+   "f1_neg": 0.020942408376963352,
+   "f1_pos": 0.9677974857930084,
+   "cm": [
+    [
+     2,
+     187
+    ],
+    [
+     0,
+     2810
+    ]
+   ],
+   "egitim_sn": 0.6528995037078857,
+   "tahmin_ms_ornek": 0.00024875349583487467,
+   "n_train": 10000,
+   "n_test": 2999
+  },
+  {
+   "alan": "urun",
+   "oznitelik": "kelime",
+   "model": "Lojistik Regresyon",
+   "accuracy": 0.938646215405135,
+   "macro_f1": 0.7363355236249518,
+   "f1_neg": 0.5053763440860215,
+   "f1_pos": 0.967294703163882,
+   "cm": [
+    [
+     94,
+     95
+    ],
+    [
+     89,
+     2721
+    ]
+   ],
+   "egitim_sn": 0.7770810127258301,
+   "tahmin_ms_ornek": 0.00018261002874167691,
+   "n_train": 10000,
+   "n_test": 2999
+  },
+  {
+   "alan": "urun",
+   "oznitelik": "kelime",
+   "model": "Lineer SVM",
+   "accuracy": 0.938646215405135,
+   "macro_f1": 0.719348998067338,
+   "f1_neg": 0.47126436781609193,
+   "f1_pos": 0.967433628318584,
+   "cm": [
+    [
+     82,
+     107
+    ],
+    [
+     77,
+     2733
+    ]
+   ],
+   "egitim_sn": 0.6852850914001465,
+   "tahmin_ms_ornek": 0.00019286544611550203,
+   "n_train": 10000,
+   "n_test": 2999
+  },
+  {
+   "alan": "urun",
+   "oznitelik": "kelime",
+   "model": "Rastgele Orman",
+   "accuracy": 0.9419806602200733,
+   "macro_f1": 0.628322706371049,
+   "f1_neg": 0.28688524590163933,
+   "f1_pos": 0.9697601668404588,
+   "cm": [
+    [
+     35,
+     154
+    ],
+    [
+     20,
+     2790
+    ]
+   ],
+   "egitim_sn": 12.206041097640991,
+   "tahmin_ms_ornek": 0.06673891729575548,
+   "n_train": 10000,
+   "n_test": 2999
+  },
+  {
+   "alan": "urun",
+   "oznitelik": "kelime+karakter",
+   "model": "Naive Bayes",
+   "accuracy": 0.9376458819606536,
+   "macro_f1": 0.4943699470849859,
+   "f1_neg": 0.020942408376963352,
+   "f1_pos": 0.9677974857930084,
+   "cm": [
+    [
+     2,
+     187
+    ],
+    [
+     0,
+     2810
+    ]
+   ],
+   "egitim_sn": 3.078843116760254,
+   "tahmin_ms_ornek": 0.0021688220261652973,
+   "n_train": 10000,
+   "n_test": 2999
+  },
+  {
+   "alan": "urun",
+   "oznitelik": "kelime+karakter",
+   "model": "Lojistik Regresyon",
+   "accuracy": 0.944648216072024,
+   "macro_f1": 0.7547229119861258,
+   "f1_neg": 0.5388888888888889,
+   "f1_pos": 0.9705569350833629,
+   "cm": [
+    [
+     97,
+     92
+    ],
+    [
+     74,
+     2736
+    ]
+   ],
+   "egitim_sn": 3.4772894382476807,
+   "tahmin_ms_ornek": 0.0011825529723693705,
+   "n_train": 10000,
+   "n_test": 2999
+  },
+  {
+   "alan": "urun",
+   "oznitelik": "kelime+karakter",
+   "model": "Lineer SVM",
+   "accuracy": 0.9449816605535178,
+   "macro_f1": 0.7268521048509026,
+   "f1_neg": 0.4827586206896552,
+   "f1_pos": 0.97094558901215,
+   "cm": [
+    [
+     77,
+     112
+    ],
+    [
+     53,
+     2757
+    ]
+   ],
+   "egitim_sn": 3.460216760635376,
+   "tahmin_ms_ornek": 0.0012735797389820044,
+   "n_train": 10000,
+   "n_test": 2999
+  },
+  {
+   "alan": "urun",
+   "oznitelik": "kelime+karakter",
+   "model": "Rastgele Orman",
+   "accuracy": 0.9389796598866289,
+   "macro_f1": 0.5914244981369743,
+   "f1_neg": 0.2145922746781116,
+   "f1_pos": 0.968256721595837,
+   "cm": [
+    [
+     25,
+     164
+    ],
+    [
+     19,
+     2791
+    ]
+   ],
+   "egitim_sn": 20.144322872161865,
+   "tahmin_ms_ornek": 0.21201175385691715,
+   "n_train": 10000,
+   "n_test": 2999
+  },
+  {
+   "alan": "humir",
+   "oznitelik": "kelime",
+   "model": "Naive Bayes",
+   "accuracy": 0.8994991652754591,
+   "macro_f1": 0.8994532524181265,
+   "f1_neg": 0.9016018306636155,
+   "f1_pos": 0.8973046741726374,
+   "cm": [
+    [
+     1379,
+     132
+    ],
+    [
+     169,
+     1315
+    ]
+   ],
+   "egitim_sn": 1.4836382865905762,
+   "tahmin_ms_ornek": 0.0003461248687591298,
+   "n_train": 10000,
+   "n_test": 2995
+  },
+  {
+   "alan": "humir",
+   "oznitelik": "kelime",
+   "model": "Lojistik Regresyon",
+   "accuracy": 0.8971619365609349,
+   "macro_f1": 0.8971321083959005,
+   "f1_neg": 0.8988837820091924,
+   "f1_pos": 0.8953804347826086,
+   "cm": [
+    [
+     1369,
+     142
+    ],
+    [
+     166,
+     1318
+    ]
+   ],
+   "egitim_sn": 1.6264426708221436,
+   "tahmin_ms_ornek": 0.00024351333337952578,
+   "n_train": 10000,
+   "n_test": 2995
+  },
+  {
+   "alan": "humir",
+   "oznitelik": "kelime",
+   "model": "Lineer SVM",
+   "accuracy": 0.8988313856427379,
+   "macro_f1": 0.8987960038314291,
+   "f1_neg": 0.9006882989183874,
+   "f1_pos": 0.8969037087444709,
+   "cm": [
+    [
+     1374,
+     137
+    ],
+    [
+     166,
+     1318
+    ]
+   ],
+   "egitim_sn": 1.5186545848846436,
+   "tahmin_ms_ornek": 0.00026651933316595365,
+   "n_train": 10000,
+   "n_test": 2995
+  },
+  {
+   "alan": "humir",
+   "oznitelik": "kelime",
+   "model": "Rastgele Orman",
+   "accuracy": 0.8641068447412354,
+   "macro_f1": 0.8640966027746273,
+   "f1_neg": 0.8652763985435287,
+   "f1_pos": 0.8629168070057258,
+   "cm": [
+    [
+     1307,
+     204
+    ],
+    [
+     203,
+     1281
+    ]
+   ],
+   "egitim_sn": 37.20155572891235,
+   "tahmin_ms_ornek": 0.11382946784985881,
+   "n_train": 10000,
+   "n_test": 2995
+  },
+  {
+   "alan": "humir",
+   "oznitelik": "kelime+karakter",
+   "model": "Naive Bayes",
+   "accuracy": 0.8991652754590985,
+   "macro_f1": 0.8990458753115158,
+   "f1_neg": 0.9025177533892834,
+   "f1_pos": 0.8955739972337483,
+   "cm": [
+    [
+     1398,
+     113
+    ],
+    [
+     189,
+     1295
+    ]
+   ],
+   "egitim_sn": 6.930771350860596,
+   "tahmin_ms_ornek": 0.003405684023747261,
+   "n_train": 10000,
+   "n_test": 2995
+  },
+  {
+   "alan": "humir",
+   "oznitelik": "kelime+karakter",
+   "model": "Lojistik Regresyon",
+   "accuracy": 0.9088480801335559,
+   "macro_f1": 0.9088090012905159,
+   "f1_neg": 0.9106967615309126,
+   "f1_pos": 0.9069212410501193,
+   "cm": [
+    [
+     1392,
+     119
+    ],
+    [
+     154,
+     1330
+    ]
+   ],
+   "egitim_sn": 8.387213230133057,
+   "tahmin_ms_ornek": 0.002095297302347989,
+   "n_train": 10000,
+   "n_test": 2995
+  },
+  {
+   "alan": "humir",
+   "oznitelik": "kelime+karakter",
+   "model": "Lineer SVM",
+   "accuracy": 0.9098497495826378,
+   "macro_f1": 0.909819337571094,
+   "f1_neg": 0.9114754098360656,
+   "f1_pos": 0.9081632653061225,
+   "cm": [
+    [
+     1390,
+     121
+    ],
+    [
+     149,
+     1335
+    ]
+   ],
+   "egitim_sn": 7.511790037155151,
+   "tahmin_ms_ornek": 0.0021639172740293066,
+   "n_train": 10000,
+   "n_test": 2995
+  },
+  {
+   "alan": "humir",
+   "oznitelik": "kelime+karakter",
+   "model": "Rastgele Orman",
+   "accuracy": 0.859432387312187,
+   "macro_f1": 0.8593418143561162,
+   "f1_neg": 0.8629111038749593,
+   "f1_pos": 0.8557725248372731,
+   "cm": [
+    [
+     1325,
+     186
+    ],
+    [
+     235,
+     1249
+    ]
+   ],
+   "egitim_sn": 67.34499049186707,
+   "tahmin_ms_ornek": 0.36935575418360844,
+   "n_train": 10000,
+   "n_test": 2995
+  },
+  {
+   "alan": "tweet",
+   "oznitelik": "kelime",
+   "model": "Naive Bayes",
+   "accuracy": 0.870201096892139,
+   "macro_f1": 0.8689236667757929,
+   "f1_neg": 0.8559837728194726,
+   "f1_pos": 0.8818635607321131,
+   "cm": [
+    [
+     422,
+     89
+    ],
+    [
+     53,
+     530
+    ]
+   ],
+   "egitim_sn": 0.34766125679016113,
+   "tahmin_ms_ornek": 0.00034869262025822667,
+   "n_train": 9937,
+   "n_test": 1094
+  },
+  {
+   "alan": "tweet",
+   "oznitelik": "kelime",
+   "model": "Lojistik Regresyon",
+   "accuracy": 0.8711151736745887,
+   "macro_f1": 0.8699624945309793,
+   "f1_neg": 0.8577194752774975,
+   "f1_pos": 0.8822055137844611,
+   "cm": [
+    [
+     425,
+     86
+    ],
+    [
+     55,
+     528
+    ]
+   ],
+   "egitim_sn": 0.38759636878967285,
+   "tahmin_ms_ornek": 0.00034694915715693557,
+   "n_train": 9937,
+   "n_test": 1094
+  },
+  {
+   "alan": "tweet",
+   "oznitelik": "kelime",
+   "model": "Lineer SVM",
+   "accuracy": 0.8711151736745887,
+   "macro_f1": 0.8699168754548574,
+   "f1_neg": 0.8574317492416582,
+   "f1_pos": 0.8824020016680567,
+   "cm": [
+    [
+     424,
+     87
+    ],
+    [
+     54,
+     529
+    ]
+   ],
+   "egitim_sn": 0.3619883060455322,
+   "tahmin_ms_ornek": 0.0003079391702655464,
+   "n_train": 9937,
+   "n_test": 1094
+  },
+  {
+   "alan": "tweet",
+   "oznitelik": "kelime",
+   "model": "Rastgele Orman",
+   "accuracy": 0.8510054844606947,
+   "macro_f1": 0.8486316992157492,
+   "f1_neg": 0.8296760710553814,
+   "f1_pos": 0.867587327376117,
+   "cm": [
+    [
+     397,
+     114
+    ],
+    [
+     49,
+     534
+    ]
+   ],
+   "egitim_sn": 19.092446327209473,
+   "tahmin_ms_ornek": 0.18875625059417223,
+   "n_train": 9937,
+   "n_test": 1094
+  },
+  {
+   "alan": "tweet",
+   "oznitelik": "kelime+karakter",
+   "model": "Naive Bayes",
+   "accuracy": 0.8930530164533821,
+   "macro_f1": 0.8922745325441197,
+   "f1_neg": 0.8831168831168831,
+   "f1_pos": 0.9014321819713563,
+   "cm": [
+    [
+     442,
+     69
+    ],
+    [
+     48,
+     535
+    ]
+   ],
+   "egitim_sn": 1.7464666366577148,
+   "tahmin_ms_ornek": 0.001330916144948119,
+   "n_train": 9937,
+   "n_test": 1094
+  },
+  {
+   "alan": "tweet",
+   "oznitelik": "kelime+karakter",
+   "model": "Lojistik Regresyon",
+   "accuracy": 0.8930530164533821,
+   "macro_f1": 0.8923078864671807,
+   "f1_neg": 0.8833499501495513,
+   "f1_pos": 0.9012658227848102,
+   "cm": [
+    [
+     443,
+     68
+    ],
+    [
+     49,
+     534
+    ]
+   ],
+   "egitim_sn": 2.032081365585327,
+   "tahmin_ms_ornek": 0.00088633305411888,
+   "n_train": 9937,
+   "n_test": 1094
+  },
+  {
+   "alan": "tweet",
+   "oznitelik": "kelime+karakter",
+   "model": "Lineer SVM",
+   "accuracy": 0.8930530164533821,
+   "macro_f1": 0.8922745325441197,
+   "f1_neg": 0.8831168831168831,
+   "f1_pos": 0.9014321819713563,
+   "cm": [
+    [
+     442,
+     69
+    ],
+    [
+     48,
+     535
+    ]
+   ],
+   "egitim_sn": 1.8912885189056396,
+   "tahmin_ms_ornek": 0.0010554489749441199,
+   "n_train": 9937,
+   "n_test": 1094
+  },
+  {
+   "alan": "tweet",
+   "oznitelik": "kelime+karakter",
+   "model": "Rastgele Orman",
+   "accuracy": 0.8692870201096892,
+   "macro_f1": 0.8670790302093113,
+   "f1_neg": 0.8499475341028332,
+   "f1_pos": 0.8842105263157894,
+   "cm": [
+    [
+     405,
+     106
+    ],
+    [
+     37,
+     546
+    ]
+   ],
+   "egitim_sn": 30.615570545196533,
+   "tahmin_ms_ornek": 0.17161779037559272,
+   "n_train": 9937,
+   "n_test": 1094
+  }
+ ],
+ "best": [
+  "Lojistik Regresyon",
+  "kelime+karakter"
+ ],
+ "cross_domain": [
+  {
+   "egitim": "urun",
+   "test": "urun",
+   "model": "Lojistik Regresyon",
+   "accuracy": 0.944648216072024,
+   "macro_f1": 0.7547229119861258,
+   "f1_neg": 0.5388888888888889,
+   "f1_pos": 0.9705569350833629,
+   "cm": [
+    [
+     97,
+     92
+    ],
+    [
+     74,
+     2736
+    ]
+   ]
+  },
+  {
+   "egitim": "urun",
+   "test": "humir",
+   "model": "Lojistik Regresyon",
+   "accuracy": 0.7035058430717863,
+   "macro_f1": 0.6856927296500827,
+   "f1_neg": 0.6108676599474145,
+   "f1_pos": 0.7605177993527508,
+   "cm": [
+    [
+     697,
+     814
+    ],
+    [
+     74,
+     1410
+    ]
+   ]
+  },
+  {
+   "egitim": "urun",
+   "test": "tweet",
+   "model": "Lojistik Regresyon",
+   "accuracy": 0.5292504570383912,
+   "macro_f1": 0.43286677034733023,
+   "f1_neg": 0.19906687402799378,
+   "f1_pos": 0.6666666666666666,
+   "cm": [
+    [
+     64,
+     447
+    ],
+    [
+     68,
+     515
+    ]
+   ]
+  },
+  {
+   "egitim": "humir",
+   "test": "urun",
+   "model": "Lojistik Regresyon",
+   "accuracy": 0.8296098699566522,
+   "macro_f1": 0.6171883059867682,
+   "f1_neg": 0.33202614379084966,
+   "f1_pos": 0.9023504681826868,
+   "cm": [
+    [
+     127,
+     62
+    ],
+    [
+     449,
+     2361
+    ]
+   ]
+  },
+  {
+   "egitim": "humir",
+   "test": "humir",
+   "model": "Lojistik Regresyon",
+   "accuracy": 0.9088480801335559,
+   "macro_f1": 0.9088090012905159,
+   "f1_neg": 0.9106967615309126,
+   "f1_pos": 0.9069212410501193,
+   "cm": [
+    [
+     1392,
+     119
+    ],
+    [
+     154,
+     1330
+    ]
+   ]
+  },
+  {
+   "egitim": "humir",
+   "test": "tweet",
+   "model": "Lojistik Regresyon",
+   "accuracy": 0.5703839122486288,
+   "macro_f1": 0.5687176441773778,
+   "f1_neg": 0.5955249569707401,
+   "f1_pos": 0.5419103313840156,
+   "cm": [
+    [
+     346,
+     165
+    ],
+    [
+     305,
+     278
+    ]
+   ]
+  },
+  {
+   "egitim": "tweet",
+   "test": "urun",
+   "model": "Lojistik Regresyon",
+   "accuracy": 0.93297765921974,
+   "macro_f1": 0.4826634466103157,
+   "f1_neg": 0.0,
+   "f1_pos": 0.9653268932206314,
+   "cm": [
+    [
+     0,
+     189
+    ],
+    [
+     12,
+     2798
+    ]
+   ]
+  },
+  {
+   "egitim": "tweet",
+   "test": "humir",
+   "model": "Lojistik Regresyon",
+   "accuracy": 0.5015025041736227,
+   "macro_f1": 0.3488869716528153,
+   "f1_neg": 0.03365695792880259,
+   "f1_pos": 0.664116985376828,
+   "cm": [
+    [
+     26,
+     1485
+    ],
+    [
+     8,
+     1476
+    ]
+   ]
+  },
+  {
+   "egitim": "tweet",
+   "test": "tweet",
+   "model": "Lojistik Regresyon",
+   "accuracy": 0.8930530164533821,
+   "macro_f1": 0.8923078864671807,
+   "f1_neg": 0.8833499501495513,
+   "f1_pos": 0.9012658227848102,
+   "cm": [
+    [
+     443,
+     68
+    ],
+    [
+     49,
+     534
+    ]
+   ]
+  }
+ ],
+ "learning_curve": [
+  {
+   "alan": "humir",
+   "n_train": 500,
+   "macro_f1": 0.8390431272857015,
+   "accuracy": 0.8390651085141904
+  },
+  {
+   "alan": "humir",
+   "n_train": 1000,
+   "macro_f1": 0.8543174826160957,
+   "accuracy": 0.854424040066778
+  },
+  {
+   "alan": "humir",
+   "n_train": 2000,
+   "macro_f1": 0.8821217034165623,
+   "accuracy": 0.8821368948247078
+  },
+  {
+   "alan": "humir",
+   "n_train": 5000,
+   "macro_f1": 0.9011220415356131,
+   "accuracy": 0.9011686143572621
+  },
+  {
+   "alan": "humir",
+   "n_train": 10000,
+   "macro_f1": 0.9088090012905159,
+   "accuracy": 0.9088480801335559
+  },
+  {
+   "alan": "tweet",
+   "n_train": 500,
+   "macro_f1": 0.7909941785257708,
+   "accuracy": 0.7925045703839122
+  },
+  {
+   "alan": "tweet",
+   "n_train": 1000,
+   "macro_f1": 0.8334991217279215,
+   "accuracy": 0.8345521023765996
+  },
+  {
+   "alan": "tweet",
+   "n_train": 2000,
+   "macro_f1": 0.8593365923020101,
+   "accuracy": 0.8601462522851919
+  },
+  {
+   "alan": "tweet",
+   "n_train": 5000,
+   "macro_f1": 0.8813679429662301,
+   "accuracy": 0.8820840950639853
+  },
+  {
+   "alan": "tweet",
+   "n_train": 9937,
+   "macro_f1": 0.8923078864671807,
+   "accuracy": 0.8930530164533821
+  }
+ ]
+}

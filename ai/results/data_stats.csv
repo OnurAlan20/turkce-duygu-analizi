@@ -1,0 +1,7 @@
+alan,bolum,n,pozitif_orani,ort_karakter
+urun,train,10000,0.937,162.0
+urun,test,3000,0.937,160.3
+humir,train,10000,0.499,299.6
+humir,test,3000,0.496,299.1
+tweet,train,9937,0.553,78.9
+tweet,test,1096,0.533,80.0

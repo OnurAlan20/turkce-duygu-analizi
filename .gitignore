@@ -1,0 +1,18 @@
+# Gizli / kişisel
+.env
+*.env
+!.env.example
+CLAUDE.md
+.claude/
+
+# Ortamlar ve derleme çıktıları
+.venv/
+node_modules/
+client/.next/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+
+# Büyük dosyalar: eğitilmiş modeller (ilk kurulumda yeniden eğitilir)
+ai/models/

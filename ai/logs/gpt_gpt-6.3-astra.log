@@ -1,0 +1,7 @@
+[gpt-6.3-astra zero-shot] urun örnek cevaplar: ['pozitif', 'negatif', 'pozitif', 'pozitif', 'pozitif']
+urun: acc=0.9600 mF1=0.8464 geçersiz=0 1635 ms/örnek  $1.1270/1000
+[gpt-6.3-astra zero-shot] humir örnek cevaplar: ['pozitif', 'negatif', 'pozitif', 'negatif', 'negatif']
+humir: acc=0.9767 mF1=0.9767 geçersiz=0 1729 ms/örnek  $1.3897/1000
+[gpt-6.3-astra zero-shot] tweet örnek cevaplar: ['pozitif', 'pozitif', 'negatif', 'negatif', 'negatif']
+tweet: acc=0.6833 mF1=0.6634 geçersiz=0 1656 ms/örnek  $0.9620/1000
+Yazıldı: openai__gpt-6.3-astra__zero-shot

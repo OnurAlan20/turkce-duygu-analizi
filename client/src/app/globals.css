@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+/* Renkler: sunumla aynı dil. series-* = model aileleri (grafiklerde doğrulanmış palet). */
+:root {
+  --surface-0: #f5f6f9;
+  --surface-1: #ffffff;
+  --surface-2: #eef1f6;
+  --border: #e2e6ec;
+  --text-primary: #14213d;
+  --text-secondary: #5b6474;
+  --grid: #eceef2;
+  --brand: #1b64be;
+  --brand-ink: #14213d;
+  --series-1: #257de0; /* Klasik ML */
+  --series-2: #f47230; /* Derin öğrenme */
+  --series-3: #00b894; /* LLM */
+  --pos: #0f8a3c;
+  --neg: #d92d3a;
+  --seq-0: #f3f7fc;
+  --seq-1: #0e3d7e;
+  --seq-ink-hi: #ffffff;
+  --shadow: 0 1px 2px rgb(20 33 61 / 0.04), 0 4px 16px rgb(20 33 61 / 0.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface-0: #0d1117;
+    --surface-1: #151b24;
+    --surface-2: #1c2430;
+    --border: #283241;
+    --text-primary: #eef1f6;
+    --text-secondary: #9aa4b5;
+    --grid: #263040;
+    --brand: #6aa7f0;
+    --brand-ink: #eef1f6;
+    --series-1: #338ced;
+    --series-2: #e76624;
+    --series-3: #00a888;
+    --pos: #2cc463;
+    --neg: #f06b74;
+    --seq-0: #1f2833;
+    --seq-1: #84b9f3;
+    --seq-ink-hi: #111111;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.3);
+  }
+}
+@theme inline {
+  --color-surface-0: var(--surface-0);
+  --color-surface-1: var(--surface-1);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--border);
+  --color-ink: var(--text-primary);
+  --color-muted: var(--text-secondary);
+  --color-brand: var(--brand);
+  --color-brand-ink: var(--brand-ink);
+  --color-s1: var(--series-1);
+  --color-s2: var(--series-2);
+  --color-s3: var(--series-3);
+  --color-pos: var(--pos);
+  --color-neg: var(--neg);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-space);
+}
+body {
+  background: var(--surface-0);
+  color: var(--text-primary);
+}
+.card {
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+.eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--brand);
+}
+.font-display {
+  font-family: var(--font-space), var(--font-geist-sans), sans-serif;
+  letter-spacing: -0.01em;
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+.rise { animation: rise 0.35s ease-out both; }
+@keyframes shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, var(--surface-2) 0%, var(--surface-0) 50%, var(--surface-2) 100%);
+  background-size: 800px 100%;
+  animation: shimmer 1.2s linear infinite;
+  border-radius: 8px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .rise, .skeleton { animation: none; }
+}
